@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/joaofrancowork/rag-docs-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/joaofrancowork/rag-docs-assistant/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-black)
-![Coverage](https://img.shields.io/badge/coverage-98%25-black)
 ![License](https://img.shields.io/badge/license-MIT-black)
+
+> **Origin.** Built around a question we meet at [ELEVA](https://www.eleva-ai.pt): how to let an assistant answer from a client's own documents, cite the page, and say "I don't know" otherwise.
+> Built in November 2026 with Claude Code as a pair programmer: I set the problem, design and evaluation, reviewed the code and ran every experiment on my own machine. Open [issues](https://github.com/joaofrancowork/rag-docs-assistant/issues) list what comes next.
 
 Ask questions about your PDFs and get short answers that **cite the exact page**, or an honest
 "I don't know". Hybrid retrieval (dense + BM25), a reranking stage, **Claude and OpenAI
